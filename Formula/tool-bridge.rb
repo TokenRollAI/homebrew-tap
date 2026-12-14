@@ -1,8 +1,8 @@
 class ToolBridge < Formula
   desc "CLI for discovering and invoking tools through Tool Bridge"
   homepage "https://github.com/TokenRollAI/tool-bridge"
-  url "https://registry.npmjs.org/@tool-bridge/cli/-/cli-0.32.0.tgz"
-  sha256 "9816a5471764952ab56dfe158b783c7a7d6beb001977e9e93fd8e85de1c2c122"
+  url "https://registry.npmjs.org/@tool-bridge/cli/-/cli-0.43.0.tgz"
+  sha256 "a889baeacbbf4dce5873b431e7b6621e6535b7c0e46615c1ea040b0881f5516b"
   license "MIT"
 
   depends_on "node"
